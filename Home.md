@@ -20,12 +20,15 @@ To create an inspiring learning environment that enables people to learn by them
 
 # The plan of approach
 
-* Define what is required
-* Find solutions and ideas
-* Learn by doing, trial and error
+* Define what is required and can be realised
+* Experiment
+  * Find solutions and ideas
+  * Learn by doing, trial and error
 * Evaluate
-* Develop what is not yet there
-* Improve what needs improvement
+* Produce
+  * Develop what is not yet there
+  * Improve what needs improvement
 * Make available (publish on internet)
+* Get feedback
 * Getting support (hands-on, advice, knowledge, financial)
 
