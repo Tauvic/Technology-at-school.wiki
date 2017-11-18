@@ -9,10 +9,11 @@ To create an inspiring learning environment that enables people to learn by them
 * Make programming easy but not too easy
 * Make it accessible for everyone (easy, fun, low cost)
 * Provide methods and tools
-  * Scratch (programming games)
-  * Snap4Arduino (programming robots, games and more, Scratch based )
-  * Algodoo (2D physics simulator)
-  * V-REP (2D physics simulator)
+  * [Scratch](https://scratch.mit.edu/) (programming games)
+  * [Snap4Arduino](http://snap4arduino.rocks/) (programming robots, games and more, Scratch based )
+  * [Minecraft Educational version](https://education.minecraft.net/)
+  * [Algodoo](http://www.algodoo.com/) (2D physics simulator)
+  * [V-REP](http://www.coppeliarobotics.com/) (2D physics simulator)
 * Provide help to use these tools
   * Inspiring ideas and examples
   * Challenging projects
