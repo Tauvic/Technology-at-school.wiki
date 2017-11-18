@@ -1,23 +1,31 @@
-Welcome to the Technology-school wiki!
-
 # The vision
-
 Enable children, elderly and myself to learn everything we like to know about programming and robots.
 
 # Mission
-To create an inspiring learning environment that enables people to learn by themselves.
+To create an inspiring learning environment that enables people to learn by themselves, in small groups or with a teacher.
 
-# The plan
+# The goal
 
 * Make programming easy but not too easy
-* Discover and tools
+* Make it accessible for everyone (easy, fun, low cost)
+* Provide methods and tools
   * Scratch (programming games)
   * Snap4Arduino (programming robots, games and more, Scratch based )
   * Algodoo (2D physics simulator)
   * V-REP (2D physics simulator)
-* Provide help, materials to use these tools
-  * Ideas and examples
+* Provide help to use these tools
+  * Inspiring ideas and examples
   * Challenging projects
   * Structured tutorials and lessons
-* Getting support
+
+# The plan of approach
+
+* Define what is required
+* Find solutions and ideas
+* Learn by doing, trial and error
+* Evaluate
+* Develop what is not yet there
+* Improve what needs improvement
+* Make available (publish on internet)
+* Getting support (hands-on, advice, knowledge, financial)
 
