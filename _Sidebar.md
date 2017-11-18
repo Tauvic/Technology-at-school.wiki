@@ -1,2 +1,3 @@
 Links:
-http://www.ontdekbitt.nl/
+* [Blog](https://tauvicr.wordpress.com/)
+* [Ontdekbitt](http://www.ontdekbitt.nl/)
