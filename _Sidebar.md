@@ -1,5 +1,6 @@
 Links:
 * [Blog](https://tauvicr.wordpress.com/)
 * [Ontdekbitt](http://www.ontdekbitt.nl/)
-* https://project.ecraft2learn.eu/
-* http://er4stem.acin.tuwien.ac.at/
+* [Platform techniek](http://www.platform-techniek.nl/)
+* [eCraft2Learn](https://project.ecraft2learn.eu/)
+* [Educational Robotics for STEM](http://er4stem.acin.tuwien.ac.at/)
