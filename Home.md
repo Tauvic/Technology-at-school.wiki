@@ -14,6 +14,7 @@ To create an inspiring learning environment that enables people to learn by them
   * [Minecraft Educational version](https://education.minecraft.net/)
   * [Algodoo](http://www.algodoo.com/) (2D physics simulator)
   * [V-REP](http://www.coppeliarobotics.com/) (2D physics simulator)
+  * [FreeCAD](https://www.freecadweb.org/) 3D Design tool
 * Provide help to use these tools
   * Inspiring ideas and examples
   * Challenging projects
