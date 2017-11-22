@@ -2,7 +2,7 @@
 Enable children, elderly and myself to learn everything we like to know about programming and robots.
 
 # Mission
-To create an inspiring learning environment that enables people to learn by themselves, in small groups or with a teacher.
+To create an inspiring learning environment that enables people to learn by themselves, in small groups, with a teacher or just by yourself.
 
 # The goal
 
