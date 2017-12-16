@@ -6,3 +6,4 @@ Links:
 * [Educational Robotics for STEM](http://er4stem.acin.tuwien.ac.at/)
 * [Python](https://www.youtube.com/watch?v=SQont-mTnfM)
 * [Node bots](http://nodebots.io/)
+* [Makeblock library](http://learn.makeblock.com/en/Makeblock-library-for-Arduino/index.html)
