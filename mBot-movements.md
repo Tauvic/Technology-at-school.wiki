@@ -26,15 +26,15 @@ Speed tests
 
 # Line following
 
-Out of the box the mBot robot has a 2 sensor line detector. This sensor can be used for basic line following but cannot detect line crossings.
+Out of the box the mBot robot has a 2 sensor line detector. This sensor can be used for basic line following but cannot detect line crossings because for that we need more sensors.
   <img align="right" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/line_crossing_1.jpg"/>
 
 ***
 
-<img align="left" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/MeLineFollowerSensor.jpg"/>
 For this we need a line sensor with multiple sensors a so called sensor array.
+<img align="right" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/MeLineFollowerSensor.jpg"/>
 
-
+> Me Line Follower Array is specially designed for professional users who need to make advanced line-following robots. It has 6 pairs of infrared sensors on which the high-precision comparators will compare the detected colors. Compared to Me Line Follower, it has higher precision. When a black line on the white background is detected by the comparators, the LED light will turn on and the robot will move along the black line. But when a white line on black background is detected, robot will follow the white line. You can also adjust the sensitivity with the potentiometer next to the sensors, so that the sensors will be adapted to different surroundings and detecting heights. This module utilizes unibus to transmit data. The MCU inside is used to send data to the main controller.<
 
 Line driving
 * Follow a straight line
