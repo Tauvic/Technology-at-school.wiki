@@ -27,7 +27,7 @@ Speed tests
 # Line following
 
 Out of the box the mBot robot has a 2 sensor line detector. This sensor can be used for basic line following but cannot detect line crossings because for that we need more sensors.
-  <img align="right" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/line_crossing_1.jpg"/>
+<img align="right" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/line_crossing_1.jpg"/>
 
 ***
 
@@ -41,6 +41,8 @@ Although qualified as "professional" the Me Line Follower Array does not come wi
 Standard line following use cases
 * Follow a (more or less) straight line
 * Curved line following
+
+<img align="right" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/line_follower_1.jpg"/>
 
 Detecting lines, crossings and making turns
 * Detect T-crossing
