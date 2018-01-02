@@ -14,7 +14,7 @@ Now you want to turn left or right for 90 degrees. You have to drive one wheel f
 * Use a grid, a line sensor and detect when it has made a 90 degrees turn (independent of speed, cheap)
 * Use a gyro sensor, sense its turn rate and calculate the turn (expensive, complex, no lines required)
 
-In order to make the robot move as you wan't you have to find out how it works the best for you, your skills and your budge. Each robot has slightly different behavior because motors are not exactly equal and batteries loose power over time. You also like to keep your robot in good shape by minimizing the wear of motor and gearbox, by driving the robot with care and minimize abrupt speeds changes. To achieve all this you have to design your software with care and calibrate your robots sensors.
+In order to make the robot move as you wan't you have to find out how it works the best for you, your skills and your budget. Each robot has slightly different behavior because motors are not exactly equal and batteries loose power over time. You also like to keep your robot in good shape by minimizing the wear of motor and gearbox, by driving the robot with care and minimize abrupt speeds changes. To achieve all this you have to design your software with care and calibrate your robots sensors.
 
 ## Calibrating the robot
 
