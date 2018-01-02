@@ -1,7 +1,23 @@
 # Motor basics
 
+## The theory
 <img align="right" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/differential_drive_1.png">
-The robot has two wheels in a configuration called <a href="https://en.wikipedia.org/wiki/Differential_wheeled_robo">differential drive</a>. The speed of the motor is regulated by setting the power of the motor to a value ranging from -255 to 255. A negative value rotates the wheel backwards a positive moves it in a forward direction. The robot will move forward in a straight line when both motors receive equal power. The rotates around its own axle (like a tank) when the motors are powered with opposite power settings.
+The robot has two wheels in a configuration called <a href="https://en.wikipedia.org/wiki/Differential_wheeled_robo">differential drive</a>. The speed of the motor is regulated by setting the power of the motor to a value ranging from -255 to 255. A negative value rotates the wheel backwards a positive moves it in a forward direction. The robot will move forward in a straight line when both motors receive equal power (L=R). It will make a left turn when the right motor receives more power then the left motor (L&lt;R). The robot rotates around its own axle (like a tank) when the motors are powered with opposite power settings (L=-R).
+
+## Practice
+
+So far the theory. In practice the robot will not move at all when there is not enough power applied to the motor, this because of friction and inertia. At least a setting in the range of 60-70 is required to get the robot into motion. Once the robot is moving this power can be reduced.
+
+Now you want to turn left or right for 90 degrees. You have to drive one wheel for some time to make it turn. But when should you stop its turn? Driving it too short won't make a 90 degrees turn and driving to long will make it spin around. There are some methods to make a proper turn:
+
+* Use a timer and determine its rotation experimental (depends on robot speed, cheap, inaccurate)
+* Use a grid, a line sensor and detect when it has made a 90 degrees turn (independent of speed, cheap)
+* Use a gyro sensor, sense its turn rate and calculate the turn (expensive, complex, no lines required)
+
+In order to make the robot move as you wan't you have to find out how it works. Each robot has slightly different behavior because motors are not exactly equal and batteries loose power over time. You have to calibrate your robot.
+
+Making turns
+
 
 * Normal speed
 * Maximum speed
