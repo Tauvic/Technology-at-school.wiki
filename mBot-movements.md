@@ -18,11 +18,17 @@ In order to make the robot move as you wan't you have to find out how it works t
 
 ## Calibrating the robot
 
-* Normal speed
-* Minimum speed
-* Maximum speed
-* Acceleration
+Speed tests
+* Power-speed-ratio Find out for each power setting (range 0-255) the actual speed in cm per second.
+* Minimum-start-speed: Determine the minimal required power at which the robot starts moving.
+* Minimum-rolling-speed: Determine the minimal required power at which the robot keeps moving.
+* Acceleration: Determine time to accelerate from zero to a certain speed
 
-Turning
-* 
+Line driving
+* Follow a straight line
+* Curved line following
+
+Turning 90 degrees
+* Detect T-crossing
+
 Line sensor array
