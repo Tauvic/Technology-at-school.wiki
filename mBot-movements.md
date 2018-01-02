@@ -28,7 +28,11 @@ Line driving
 * Follow a straight line
 * Curved line following
 
-Turning 90 degrees
+Detecting lines, crossings and making turns
 * Detect T-crossing
+* Detect left / right turn
+* Detect X crossing
+* Detect end of line
+* Make u-turn
 
 Line sensor array
