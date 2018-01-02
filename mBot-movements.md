@@ -38,8 +38,8 @@ For this we need a line sensor with multiple sensors a so called sensor array.
 
 Although qualified as "professional" the Me Line Follower Array does not come with out of the box documentation, software and guidance. It takes quit a lot of work and frustration to get it working. But once it works it works quit well, but consumes a lot of energy and drains the batteries.
 
-Line driving
-* Follow a straight line
+Standard line following use cases
+* Follow a (more or less) straight line
 * Curved line following
 
 Detecting lines, crossings and making turns
