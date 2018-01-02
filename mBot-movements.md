@@ -1,6 +1,7 @@
 # Motor basics
 
-The speed of the motor is regulated by setting the power of the motor to a value ranging from -255 to 255. A negative value rotates the wheel backwards a positive moves it in a forward direction. The robot has two wheels.
+<img align="right" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/differential_drive_1.png">
+The robot has two wheels in a configuration called [differential drive](https://en.wikipedia.org/wiki/Differential_wheeled_robot). The speed of the motor is regulated by setting the power of the motor to a value ranging from -255 to 255. A negative value rotates the wheel backwards a positive moves it in a forward direction.
 
 Normal speed
 Maximum speed
