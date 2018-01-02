@@ -16,13 +16,17 @@ Now you want to turn left or right for 90 degrees. You have to drive one wheel f
 
 In order to make the robot move as you wan't you have to find out how it works the best for you, your skills and your budget. Each robot has slightly different behavior because motors are not exactly equal and batteries loose power over time. You also like to keep your robot in good shape by minimizing the wear of motor and gearbox, by driving the robot with care and minimize abrupt speeds changes. To achieve all this you have to design your software with care and calibrate your robots sensors.
 
-## Calibrating the robot
+## Testing the robot
 
 Speed tests
 * Power-speed-ratio Find out for each power setting (range 0-255) the actual speed in cm per second.
 * Minimum-start-speed: Determine the minimal required power at which the robot starts moving.
 * Minimum-rolling-speed: Determine the minimal required power at which the robot keeps moving.
 * Acceleration: Determine time to accelerate from zero to a certain speed
+
+# Line following
+
+<img align="right" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/line_crossing_1.jpg">
 
 Line driving
 * Follow a straight line
@@ -36,3 +40,5 @@ Detecting lines, crossings and making turns
 * Make u-turn
 
 Line sensor array
+
+https://www.youtube.com/watch?v=nJpEkAQbw-U
