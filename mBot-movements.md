@@ -25,7 +25,7 @@ Speed tests
 * Acceleration: Determine time to accelerate from zero to a certain speed
 
 Results:
-* Minimum-start-speed: 60
+* Minimum-start-speed: 60 (reliable minimum speed)
 * Minimum-rolling-speed: 30 (drive 60 for 0.5 seconds and then reduce speed to 30)
 * Power-speed-ratio Find out for each power setting (range 0-255) the actual speed in cm per second.
 * Acceleration: Determine time to accelerate from zero to a certain speed
