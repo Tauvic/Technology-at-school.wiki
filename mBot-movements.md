@@ -50,7 +50,7 @@ Standard line following use cases
 
 In order to follow the line the line detector provides the robot with a indication of its relative position to the line. The value varies from minus 30 (the line is to the left) to plus 30 (the measurement unit is millimeter). When the robot is exactly on the line it receives zero. If there is no line at all the position is 64.
 
-A PID controller adjusts the motor power to both motors keep the robot on the line (motor_speed = base + error * Kp). When driving slow (80) a Kp setting of 3.0 will do fine.
+A basic [PID controller](https://en.wikipedia.org/wiki/PID_controller) adjusts the motor power every 50mSec to keep the robot on the line (motor_speed = base + error * Kp). When driving slow (80) a Kp setting of 3.0 will do fine. Note that a PID controller can only handle straight and curved lines but is not good at following sharp angles.
 
 <img align="right" width="400" src="https://github.com/Tauvic/Technology-at-school/blob/master/Robots/Makeblock/images/line_follower_1.jpg"/>
 
@@ -61,6 +61,6 @@ Detecting lines, crossings and making turns
 * Detect end of line
 * Make u-turn
 
-Line sensor array
+The line detector detects the type of crossing and the live driver makes a decision which way to go. In order to handle crossings with sharp angles the robot must temporarily switch off line following with the PID controller. The robot makes a left or right turn or passes the crossing, when clear it resumes PID driven line following.
 
-https://www.youtube.com/watch?v=nJpEkAQbw-U
+Line sensor array in action: [Video](https://www.youtube.com/watch?v=7yglq2fK8Ms&t=6s)
