@@ -2,6 +2,8 @@ Motors
 
 A DC motor is cheap but not very accurate
 
+[detail](https://www.pololu.com/product/181)
+
 [Select batteries](https://vsblogs.wordpress.com/2012/02/09/select-the-right-battery-for-your-robot-dc-motors-part-1-of-2/)
 
 [Complete motorguide for robotics](https://www.hackster.io/taifur/complete-motor-guide-for-robotics-05d998)
