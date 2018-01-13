@@ -1,16 +1,18 @@
 The idea is to program the robot to act as a garbage truck.
 
 The plan:
-* Drive in the city
+* Drive around in the city
 * Pickup garbage
 * Bring garbage to central garbage dump
 
-# Drive in the city
+The robot drives around the city, where the roads have black lines on a white surface.
+The robot will follow a garbage pickup route, the instructions for this are send to the robot by the central computer. The robot will execute commands like "turn left on next crossing". The robot will lookout for garbage bins, notifies the computer and waits for further instructions. When a garbage bin is detected. The robot will stop and pickup the garbage bin. Then the bin is brought to the central garbage dump. The robot will continue its work until all garbage has been collected (or its batteries are empty).
 
-The robot drives around the city, the roads have black lines on a white surface.
-The robot will follow a general route the instructions for this are send by the computer to the robot. The robot will execute commands like "turn left on next crossing". The robot will detect when it sees a garbage bin, notifies the computer and waits for further instructions.
+# Drive around in the city
+
 
 # Pickup garbage
+
 
 
 # Bring garbage to central garbage dump
